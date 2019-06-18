@@ -1,0 +1,131 @@
+# Feature Overview
+
+## Global Features
+
+These features will run on every page since most of them deal with the information displayed at the top of the website.
+
+### Remove the banner:
+
+Remove either the Banner Image or the Home button, because both link to the home page.
+
+Hiding the banner image provides a significant increase in vertical space. If your userscript extension is not caching the script's stylesheet, you may experience a "flash" as the banner loads in and is immediately removed. This does not seem to be present in Chrome using Violentmonkey, but appears in Firefox using Tampermonkey.
+
+Hiding the Home button simply tidies up the navigation menu.
+
+### Remove the browse button:
+
+The Search button and Browse button lead to the same location, with minimal differences. Since this script does a lot of "tidying up" it may seem weird that it takes you to the more cluttered of the two pages, but the Search page is much more useful and cleaning up the Search page is a planned enhancement.
+
+### Bypass the vault info page:
+
+After using the Vault once, you know how to use it. By bypassing the Vault Info page and going directly to the vault, you save yourself an unnecessary click and page load.
+
+### Shorten the vault & ratio text:
+
+By default, the Vault and Ratio are displayed as very long and very accurate numbers because some people have complained about how the numbers "don't change". However, we all know this is because those numbers/ratios can be exponentially huge, so small changes wouldn't otherwise show up.
+
+The Vault text is displayed as `X.XXX miliion`, which provides plenty of detail to let you know the progress of the Vault.
+
+The Ratio text is reduced from six decimal places to two (`X.XX`), which may be a helpful space-saving measure if you've added extra links to your header area.
+
+## Browse & Search Features
+
+### Hide/show snatched:
+
+Create a button on the Search page that allows any previously snatched torrent results to be hidden. This includes *any* result that is currently—or has ever been—downloaded by you. By default, the feature does not hide anything until the button is clicked. The button can be found immediately before the Clear New button.
+
+### Persist snatched toggle:
+
+Make the Toggle Snatch feature remember if snatches are being hidden/shown. If snatches are set to Hidden, loading a Search page will result in those results being automatically hidden (and vice versa).
+
+*Note: Pages like "My Uploads" also count as search pages but consist solely of results that count as snatched. Using this feature on those pages will hide everything. This may cause confusion if the toggle is actively and set to Hide Snatched.*
+
+### Plaintext search results:
+
+Retrieve all results from the current Search page and formats them into a simple plaintext list separated by a new line (`\n`). The titles and authors are not checked for errors, unlike in the MAM-to-Goodreads feature, they are provided as-is. Two buttons are inserted at the top of the search results.
+
+**Show/Hide Plaintext**: Toggles an expandable text field populated with the plaintext results. This is always closed by default.
+
+**Copy Plaintext**: Directly copies the plaintext results to your clipboard for immediate use. The Plaintext Results panel does not need to be open for this to work, as the results are generated as soon as the Search results arrive.
+
+The Plaintext results are primarily useful for automation, so they follow a specific format.
+1. `Title `: Full title of the result.
+2. `(Series)`: If any series are provided, they appear wrapped in parentheses.
+3. `BY Author AND Author`: The first author is always preceded by `BY`; any following authors are preceded by `AND`.
+4. `FT Narrator AND Narrator`: The first narrator is always preceded by `FT`; any following narrators are preceded by `AND`.
+
+## Torrent Features
+
+### MAM-to-Goodreads buttons:
+
+This is the feature that started it all. Up to four extra buttons will be added to the Torrent details page, each one linking to a custom Goodreads search. The searches are not 100% accurate, as they depend on the information available on the page being both accurate and formatted correctly, but some amount of logic exists to fix common problems. Regardless, once a search has been generated, it's often easy to see why it's not returning results and simply fix it on Goodreads.
+
+Titles are processed to remove any text in brackets, are checked to see if they are split with a dash, removing the second half (unless the first half is the author name), and are shortened enough (if needed) that they should still be specific but not *overly* specific.
+
+Authors with initials are changed from the site's format of `A B Name` to Goodreads' `AB Name`.
+
+**Title + Author**: The most useful search type. This button exists if the author was provided (if an author was not provided, you should probably Report that page). A generic Goodreads search is submitted with the title followed by up to 3 author names.
+
+**Title**: For generic book names, this will seldom be useful. A Goodreads book title search is submitted using only the title. This search may return false positives, but can be useful if the author was not provided or was otherwise inaccurate (misspelled or using a different pen name).
+
+**Author**: Useful for exploring other works by the author(s). This button exists if the author was provided (if an author was not provided, you should probably Report that page). A Goodreads author search is submitted and should accurately find the author page.
+
+**Series**: Useful for exploring the series the book belongs to. This button only exists if a series was provided. If a book has more than one series, problems may occur. Goodreads does not have a series search, so a generic Goodreads search is submitted using the series name and including `,` to try to find books that are part of a series. The search results prioritize book names, but the series is often on the first page or results.
+
+### Default thank you gift:
+
+If you have an amount you often prefer to give, autofill the Thanks box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `5000`), the maximum will be used instead.
+
+## Shoutbox Features
+
+### Emphasize users:
+
+Emphasize shouts by specified users. You may use User IDs or Usernames; usernmaes are not case sensitive. Shouts by the relevant users will automatically use the Emphasis Style settings even if no Emphasis Style has been submitted.
+
+### Emphasis style:
+
+Change the background color of shouts by people in the Emphasize Users list to make them stand out more. By default, this adds a transparent 50% grey which appears lighter when using the dark theme and darker when using the light theme. Default: `0, 0%, 50%, 0.3`.
+
+The style takes 4 comma-separated values for Hue, Saturation, Lightness, and Alpha (Opacity).
+
+**Hue**: Any number from `0-360` corresponding to the color wheel. The start and end values are both pure `red`.
+
+**Saturation**: Any percent from `0-100%`. A value of `0%` is completely desaturated (grey) and a value of `100%` is fully saturated.
+
+**Lightness**: Any percent from `0-100%`. Values below `50%` are shades of the hue, with `0%` being `black`; values above `50%` are tints of the hue, with `100%` being `white`.
+
+**Alpha**: Any number from `0-1`. A value of `0` is transparent, `0.5` would be half-transparent, and `1` is fully opaque.
+
+### Mute users:
+
+Similarly to the Emphasize Users features, any shout matching a provided User ID or Username will have a style applied to it. By muting a user, any shout they make will be automatically blurred and deemphasized, much like some "spoiler" tags. Hovering the mouse over a muted shout will reveal its text.
+
+Muted shouts receives a blur filter of `3px` and a reduction of opacity to `0.3`. Temporarily unmuted shouts remove the blur but only receive a slight increase in opacity to `0.7`.
+
+*Note: If someone is saying the sort of things that would make you want to mute them, consider if they are breaking site rules. If they are, reporting them is the best cause of action. But I get it, some people just never get along and if you'd just rather not see what certain people say this is a good solution.*
+
+## Vault Features
+
+### Simplify the vault:
+
+Remove all images and text from the vault page except for the Donate prompt and list of donations. Everything else is just clutter anyway. This also works on the Vault Info page if you've chosen not to skip over it for some reason.
+
+## User Features
+
+### Default gift:
+
+Similarly to the Default Thank You Gift, if you have an amount you often prefer to give, autofill the Gift box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `1000`), the maximum will be used instead.
+
+## Other Features
+
+### Enable MAM+ alerts:
+
+MAM+ alerts are my way of letting you know about changes to the extension. A small banner will appear at the bottom of the screen with important or useful information. These banners only show up once and cannot be triggered again. Currently, there are two circumstances where a message will be generated.
+
+**Welcome message**: When installing the script for the first time, a small welcome message will be displayed at the bottom of the page. It directs new users to their Preference page where the MAM+ settings are generated, since practically nothing is enabled in MAM+ by default.
+
+**Update message**: When a new version of the script is installed, the message will display a summary of changes and, if relevant, a list of known bugs that have been introduced.
+
+### Error log:
+
+**There is no need to enable this feature for general use** though enabling it will not have any consequences. When enabled, the script will provide more verbose log messages to the Browser console. This is useful only for debugging.
