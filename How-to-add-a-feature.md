@@ -96,7 +96,7 @@ tag: string; /* Short title/info appearing before the dropdown */
 placeholder: string; /* Example shown in empty textbox */
 ```
 
-## Initilization
+## Initialization
 In order for your feature to be run, it _must_ be added to `features.ts`. This page also determines the order in which settings will be generated on the Settings page. Settings will be grouped by type (not controlled by this page), and Features of one type that are called before other Features of the same type will appear first.
 
 Simply add `new YourFeatureName();` in the appropriate location inside the constructor.
