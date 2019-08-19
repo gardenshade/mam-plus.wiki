@@ -1,7 +1,7 @@
 As of v4, the modular nature of the userscript's code means adding new features has been somewhat standardized. Unless the new feature runs before the page has even loaded there will only be a few key building blocks that all features require:
-* The appropriate **page module** (`src/modules/`) to organize based on the feature's scope
+* The appropriate [**page module**](#page-modules) (`src/modules/`) to organize based on the feature's scope
 * The [**feature class**](#feature-class) (inside the module) which contains all of the feature's logic
-* The feature **initialization** inside `src/features.ts`
+* The feature [**initialization**](#initialization) inside `src/features.ts`
 
 ## Page Modules
 The page modules store all the typescript files relating to specific scopes: usually, single pages or types of pages that the feature will run on. These are purely for organizational purposes, as the feature's scope is determined by the feature's Class, not its directory.
