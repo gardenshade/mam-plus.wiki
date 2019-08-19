@@ -1,6 +1,6 @@
 As of v4, the modular nature of the userscript's code means adding new features has been somewhat standardized. Unless the new feature runs before the page has even loaded there will only be a few key building blocks that all features require:
 * The appropriate **page module** (`src/modules/`) to organize based on the feature's scope
-* The **feature class** (inside the module) which contains all of the feature's logic
+* The [**feature class**](#feature-class) (inside the module) which contains all of the feature's logic
 * The feature **initialization** inside `src/features.ts`
 
 ## Page Modules
@@ -30,7 +30,7 @@ If you wish to add a new page scope, additional changes are required:
 * Add the new `/modules/page.ts` file
 * In `types.ts`, add the page to `ValidPage` and `SettingGroup` types
 * In `check.ts`, find the `page()` function and add a new entry to the `cases` Object. The property should be the string returned by `window.location.pathname` and the string should be the name of the page (as added to `ValidPage`)
-* Add a new comment block in `feature.ts` in a logical location
+* Add a new comment block in `feature.ts`
 
 ## Feature Class
 The feature class, placed inside the appropriate Page Module, contains all the logic of your feature. It requires a few key components in order to properly implement the `Feature` interface.
@@ -95,3 +95,8 @@ desc: string;
 tag: string; /* Short title/info appearing before the dropdown */
 placeholder: string; /* Example shown in empty textbox */
 ```
+
+## Initilization
+In order for your feature to be run, it _must_ be added to `features.ts`. This page also determines the order in which settings will be generated on the Settings page. Settings will be grouped by type (not controlled by this page), and Features of one type that are called before other Features of the same type will appear first.
+
+Simply add `new YourFeatureName();` in the appropriate location inside the constructor.
