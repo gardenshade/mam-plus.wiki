@@ -9,7 +9,7 @@ The page modules store all the typescript files relating to specific scopes: usu
 There are three special modules for atypical scopes (Global, Core, and Shared) plus the typical page scopes.
 
 ### Global
-This module is for features that run on _every_ page. Special care should be taken to ensure that the element the feature requires is present on _all_ pages; otherwise, included a race condition when starting it.
+This module is for features that run on _every_ page. Special care should be taken to ensure that the element the feature requires is present on _all_ pages; otherwise, include a race condition when starting it.
 
 ### Core
 This module is for special features that meet either of the following criteria:
