@@ -31,6 +31,7 @@ If you wish to add a new page scope, additional changes are required:
 * In `types.ts`, add the page to `ValidPage` and `SettingGroup` types
 * In `check.ts`, find the `page()` function and add a new entry to the `cases` Object. The property should be the string returned by `window.location.pathname` and the string should be the name of the page (as added to `ValidPage`)
 * Add a new comment block in `feature.ts`
+* Add a reference path in `app.ts`
 
 ## Feature Class
 The feature class, placed inside the appropriate Page Module, contains all the logic of your feature. It requires a few key components in order to properly implement the `Feature` interface.
