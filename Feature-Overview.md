@@ -12,10 +12,6 @@ Hiding the banner image provides a significant increase in vertical space. If yo
 
 Hiding the Home button simply tidies up the navigation menu.
 
-### Remove the browse button:
-
-The Search button and Browse button lead to the same location, with minimal differences. Since this script does a lot of "tidying up" it may seem weird that it takes you to the more cluttered of the two pages, but the Search page is much more useful and cleaning up the Search page is a planned enhancement.
-
 ### Bypass the vault info page:
 
 After using the Vault once, you know how to use it. By bypassing the Vault Info page and going directly to the vault, you save yourself an unnecessary click and page load.
@@ -53,6 +49,10 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 2. `(Series)`: If any series are provided, they appear wrapped in parentheses.
 3. `BY Author AND Author`: The first author is always preceded by `BY`; any following authors are preceded by `AND`.
 4. `FT Narrator AND Narrator`: The first narrator is always preceded by `FT`; any following narrators are preceded by `AND`.
+
+### Collapse the Search Box
+
+Shrink the Search box down to just the header bar and make it clickable. Clicking on the header bar will then toggle the search box between expanded and collapsed states. This feature also removes the helpful links that take up a significant portion of space above the search box.
 
 ## Torrent Features
 
