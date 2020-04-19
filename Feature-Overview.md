@@ -54,6 +54,14 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 
 Shrink the Search box down to just the header bar and make it clickable. Clicking on the header bar will then toggle the search box between expanded and collapsed states. This feature also removes the helpful links that take up a significant portion of space above the search box.
 
+### Generate Clickable Tags
+
+Convert the tags for each book on the Search page from plaintext into a clickable link that searches for that tag. There is some minor logic determining what is a tag and what isn't.
+1. Anything contained in square brackets or parenthesis is assumed to be a tag
+2. The following characters are assumed to denote tag boundaries: `, ; > |`
+3. If a string of text is longer than 30 characters after breaking at the above boundaries, it is assumed to *not* be a tag
+4. If there are no valid tags that can be generated from the tag field, the original text is not hidden
+
 ## Torrent Features
 
 ### MAM-to-Goodreads buttons:
