@@ -20,7 +20,7 @@ After using the Vault once, you know how to use it. By bypassing the Vault Info 
 
 By default, the Vault and Ratio are displayed as very long and very accurate numbers because some people have complained about how the numbers "don't change". However, we all know this is because those numbers/ratios can be exponentially huge, so small changes wouldn't otherwise show up.
 
-The Vault text is displayed as `X.XXX miliion`, which provides plenty of detail to let you know the progress of the Vault.
+The Vault text is displayed as `X.XXX million`, which provides plenty of detail to let you know the progress of the Vault.
 
 The Ratio text is reduced from six decimal places to two (`X.XX`), which may be a helpful space-saving measure if you've added extra links to your header area.
 
