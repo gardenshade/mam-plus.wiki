@@ -112,6 +112,16 @@ Muted shouts receives a blur filter of `3px` and a reduction of opacity to `0.3`
 
 *Note: If someone is saying the sort of things that would make you want to mute them, consider if they are breaking site rules. If they are, reporting them is the best cause of action. But I get it, some people just never get along and if you'd just rather not see what certain people say this is a good solution.*
 
+### Reply
+This adds a button which, when clicked, adds the user's name to the shoutbox input area. The name is automatically styled with the user's class colors. If text is already in the input area, the name is appended. *Note: For classes that use background colors, no styling is applied.*
+
+### Reply With Quote
+This adds a button which, when clicked, adds the user's name (styled with their class color) and a short snippet of text to the shoutbox input area. It is in the following format:`"<Username>: <Text>..."`
+* The text is currently 65 characters long, to the nearest whole word.
+* If the text contains a link, it will be replaced with `[Link]`.
+* Smilies are not text and are therefore ignored. Don't quote people whose messages are 100% smiley.
+* Should work even if quoting a message that was generated with `/me`.
+
 ## Vault Features
 
 ### Simplify the vault:
