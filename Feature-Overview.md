@@ -7,6 +7,8 @@
 1. [User Features](#user-features)
 1. [Other Features](#other-features)
 
+---
+
 # Feature Overview
 
 ## Global Features
@@ -130,6 +132,9 @@ This adds a button which, when clicked, adds the user's name (styled with their 
 * If the text contains a link, it will be replaced with `[Link]`.
 * Smilies are not text and are therefore ignored. Don't quote people whose messages are 100% smiley.
 * Should work even if quoting a message that was generated with `/me`.
+
+### Gift Button
+This adds a button to the message's dot menu which, when clicked, sends the user points. A text input area is added beside the button which defaults to the value set in the [Default Gift](#default-gift) setting, but the value can be temporarily changed before sending the gift. Upon successfully/unsuccessfully sending the points, a message is generated in chat notifying you of how many points were actually sent.
 
 ## Vault Features
 
