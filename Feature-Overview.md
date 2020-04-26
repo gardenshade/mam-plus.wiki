@@ -1,3 +1,12 @@
+# Table of Contents
+1. [Global Features](#global-features)
+1. [Browse & Search Features](#browse--search-features)
+1. [Torrent Features](#torrent-features)
+1. [Shoutbox Features](#shoutbox-features)
+1. [Vault Features](#vault-features)
+1. [User Features](#user-features)
+1. [Other Features](#other-features)
+
 # Feature Overview
 
 ## Global Features
