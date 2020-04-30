@@ -73,6 +73,12 @@ Convert the tags for each book on the Search page from plaintext into a clickabl
 3. If a string of text is longer than 30 characters after breaking at the above boundaries, it is assumed to *not* be a tag
 4. If there are no valid tags that can be generated from the tag field, the original text is not hidden
 
+### Random Book Button
+
+Add a button to the Search box that, when clicked, will open a random upload page in a new tab. This button uses the currently selected category in the Category dropdown to limit the randomly opened page to that category.
+
+*Note: This does not limit results to the "Default Search" settings.*
+
 ## Torrent Features
 
 ### MAM-to-Goodreads buttons:
