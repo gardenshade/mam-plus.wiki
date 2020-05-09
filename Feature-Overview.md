@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Global Features](#global-features)
-1. [Browse & Search Features](#browse--search-features)
+1. [Home Features](#home-features)
+1. [Search Features](#search-features)
 1. [Torrent Features](#torrent-features)
 1. [Shoutbox Features](#shoutbox-features)
 1. [Vault Features](#vault-features)
@@ -35,7 +36,15 @@ The Vault text is displayed as `X.XXX million`, which provides plenty of detail 
 
 The Ratio text is reduced from six decimal places to two (`X.XX`), which may be a helpful space-saving measure if you've added extra links to your header area.
 
-## Browse & Search Features
+## Home Features
+
+### Gift/Open All Newest Members
+
+This adds two buttons to the Newest Members section of the homepage and provides visual indication of which users have been gifted. (_Note: The visual indicator ONLY shows who has been gifted using this feature_). 
+- **Gift All**: Sends the value of points in the adjacent textbox to all ungifted members in the Newest Members section.
+- **Open All Ungifted**: Opens the userpages of ungifted members in the Newest Members section.
+
+## Search Features
 
 ### Hide/show snatched:
 
