@@ -38,6 +38,14 @@ The Ratio text is reduced from six decimal places to two (`X.XX`), which may be 
 
 ## Home Features
 
+### Tidy Homepage News
+
+This feature does multiple things to clean up the look of the homepage.
+- The homepage clock is removed since a global clock already exists on all pages.
+- The "Recent News" text is reduced in size.
+- An "❎" button is added to each news item which, when clicked, will dismiss that news item.
+- If there are no news items on the page, the "Recent News" text is removed
+
 ### Gift/Open All Newest Members
 
 This adds two buttons to the Newest Members section of the homepage and provides visual indication of which users have been gifted. (_Note: The visual indicator ONLY shows who has been gifted using this feature_). 
