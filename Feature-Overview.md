@@ -2,6 +2,7 @@
 1. [Global Features](#global-features)
 1. [Home Features](#home-features)
 1. [Search Features](#search-features)
+1. [Request Features](#request-features)
 1. [Torrent Features](#torrent-features)
 1. [Shoutbox Features](#shoutbox-features)
 1. [Vault Features](#vault-features)
@@ -50,7 +51,7 @@ This feature does multiple things to clean up the look of the homepage.
 
 This adds two buttons to the Newest Members section of the homepage and provides visual indication of which users have been gifted. (_Note: The visual indicator ONLY shows who has been gifted using this feature_). 
 - **Gift All**: Sends the value of points in the adjacent textbox to all ungifted members in the Newest Members section.
-- **Open All Ungifted**: Opens the userpages of ungifted members in the Newest Members section.
+- **Open All Ungifted**: Opens the user pages of ungifted members in the Newest Members section.
 
 ## Search Features
 
@@ -96,6 +97,26 @@ Add a button to the Search box that, when clicked, will open a random upload pag
 
 *Note: This does not limit results to the "Default Search" settings.*
 
+## Request Features
+
+### Hide Hidden Requesters:
+
+Visually removes any search results on the Request page that were made by users who have their username set to "Hidden".
+
+### Plaintext request results:
+
+Retrieve all results from the current Request page and formats them into a simple plaintext list separated by a new line (`\n`). The titles and authors are not checked for errors, unlike in the MAM-to-Goodreads feature, they are provided as-is. Additionally, the results ignore the MAM+ Hide Hidden Requester feature and do not distinguish between audiobooks & e-books; limit the scope of your search to filter the results. Two buttons are inserted at the top of the Request results.
+
+**Show/Hide Plaintext**: Toggles an expandable text field populated with the plaintext results. This is always closed by default.
+
+**Copy Plaintext**: Directly copies the plaintext results to your clipboard for immediate use. The Plaintext Results panel does not need to be open for this to work, as the results are generated as soon as the Request results arrive.
+
+The Plaintext results are primarily useful for automation, so they follow a specific format.
+1. `Title `: Full title of the result.
+2. `(Series)`: If any series are provided, they appear wrapped in parentheses.
+3. `BY Author AND Author`: The first author is always preceded by `BY`; any following authors are preceded by `AND`.
+4. `FT Narrator AND Narrator`: The first narrator is always preceded by `FT`; any following narrators are preceded by `AND`.
+
 ## Torrent Features
 
 ### MAM-to-Goodreads buttons:
@@ -118,11 +139,26 @@ Authors with initials are changed from the site's format of `A B Name` to Goodre
 
 If you have an amount you often prefer to give, autofill the Thanks box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `5000`), the maximum will be used instead.
 
+### Protect your ratio:
+
+Add multiple levels of visual warning to the Download button in order to avert unintended ratio loss. The amount of ratio loss that a download would cause is shown above the download button. There are three warning levels.
+1. The Download button changes color slightly (green-blue).
+1. The Download button changes color noticeably (orange).
+1. The Download button changes color obviously (red) and the button is disabled with its text changing to "FL Recommended".
+
+### Ratio Warn Level 1, 2, & 3:
+
+These three options allow you to override the default ratio warning levels to set your own thresholds. If they are empty they will remain at the default values. They must be in order from smallest to largest, though some validation checking is enabled. If a lower value is higher than a higher value, they will both be set to the same value.
+
+1. Ratio Warn L1 defaults to `0.333...`
+2. Ratio Warn L2 defaults to `0.666...`
+3. Ratio Warn L3 defaults to `1`
+
 ## Shoutbox Features
 
 ### Emphasize users:
 
-Emphasize shouts by specified users. You may use User IDs or Usernames; usernmaes are not case sensitive. Shouts by the relevant users will automatically use the Emphasis Style settings even if no Emphasis Style has been submitted.
+Emphasize shouts by specified users. You may use User IDs or Usernames; usernames are not case sensitive. Shouts by the relevant users will automatically use the Emphasis Style settings even if no Emphasis Style has been submitted.
 
 ### Emphasis style:
 
@@ -150,7 +186,7 @@ Muted shouts receives a blur filter of `3px` and a reduction of opacity to `0.3`
 This adds a button which, when clicked, adds the user's name to the shoutbox input area. The name is automatically styled with the user's class colors. If text is already in the input area, the name is appended. *Note: For classes that use background colors, no styling is applied.*
 
 ### Reply With Quote
-This adds a button which, when clicked, adds the user's name (styled with their class color) and a short snippet of text to the shoutbox input area. It is in the following format:`"<Username>: <Text>..."`
+This adds a button which, when clicked, adds the user's name (styled with their class color) and a short snippet of text to the shoutbox input area. It is in the following format:`"<Username>: <Text>…"`
 * The text is currently 65 characters long, to the nearest whole word.
 * If the text contains a link, it will be replaced with `[Link]`.
 * Smilies are not text and are therefore ignored. Don't quote people whose messages are 100% smiley.
