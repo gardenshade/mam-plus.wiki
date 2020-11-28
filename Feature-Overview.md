@@ -101,7 +101,7 @@ Add a button to the Search box that, when clicked, will open a random upload pag
 
 ### Hide Hidden Requesters:
 
-Visually removes any search results on the Request page that were made by users who have their username set to "Hidden".
+Visually removes any search results on the Request page that were made by users who have their username set to "Hidden". A button is inserted near the Search button that will allow you to temporarily toggle whether hidden requesters are being hidden.
 
 ### Plaintext request results:
 
@@ -144,7 +144,7 @@ If you have an amount you often prefer to give, autofill the Thanks box with a s
 Add multiple levels of visual warning to the Download button in order to avert unintended ratio loss. The amount of ratio loss that a download would cause is shown above the download button. There are three warning levels.
 1. The Download button changes color slightly (green-blue).
 1. The Download button changes color noticeably (orange).
-1. The Download button changes color obviously (red) and the button is disabled with its text changing to "FL Recommended".
+1. The Download button changes color obviously (red) and the button text is changed to "FL Recommended".
 
 ### Ratio Warn Level 1, 2, & 3:
 
