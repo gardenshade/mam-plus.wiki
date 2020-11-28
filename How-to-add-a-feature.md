@@ -36,6 +36,8 @@ Shared features must be `public` and can be accessed by creating a `new Shared()
 ## Feature Class
 The feature class, placed inside the appropriate Page Module, contains all the logic of your feature. It requires a few key components in order to properly implement the `Feature` interface.
 
+**If you are using VS Code, you will have access to some custom snippets to generate a new feature**. Just start typing `mp` to trigger suggestions for `mp-check`, `mp-text`, and `mp-drop`. Each one will fill out the required code for a feature of its type and will guide you through editing it.
+
 ```ts
 class YourFeatureName implements Feature {
 
