@@ -40,7 +40,7 @@ The Ratio text is reduced from six decimal places to two (`X.XX`), which may be 
 
 ## Home Features
 
-### Tidy Homepage News
+### Tidy Homepage News:
 
 This feature does multiple things to clean up the look of the homepage.
 - The homepage clock is removed since a global clock already exists on all pages.
@@ -48,7 +48,7 @@ This feature does multiple things to clean up the look of the homepage.
 - An "❎" button is added to each news item which, when clicked, will dismiss that news item.
 - If there are no news items on the page, the "Recent News" text is removed
 
-### Gift/Open All Newest Members
+### Gift/Open All Newest Members:
 
 This adds two buttons to the Newest Members section of the homepage and provides visual indication of which users have been gifted. (_Note: The visual indicator ONLY shows who has been gifted using this feature_). 
 - **Gift All**: Sends the value of points in the adjacent textbox to all ungifted members in the Newest Members section.
@@ -80,11 +80,11 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 3. `BY Author AND Author`: The first author is always preceded by `BY`; any following authors are preceded by `AND`.
 4. `FT Narrator AND Narrator`: The first narrator is always preceded by `FT`; any following narrators are preceded by `AND`.
 
-### Collapse the Search Box
+### Collapse the Search Box:
 
 Shrink the Search box down to just the header bar and make it clickable. Clicking on the header bar will then toggle the search box between expanded and collapsed states. This feature also removes the helpful links that take up a significant portion of space above the search box.
 
-### Generate Clickable Tags
+### Generate Clickable Tags:
 
 Convert the tags for each book on the Search page from plaintext into a clickable link that searches for that tag. There is some minor logic determining what is a tag and what isn't.
 1. Anything contained in square brackets or parenthesis is assumed to be a tag
@@ -92,7 +92,7 @@ Convert the tags for each book on the Search page from plaintext into a clickabl
 3. If a string of text is longer than 30 characters after breaking at the above boundaries, it is assumed to *not* be a tag
 4. If there are no valid tags that can be generated from the tag field, the original text is not hidden
 
-### Random Book Button
+### Random Book Button:
 
 Add a button to the Search box that, when clicked, will open a random upload page in a new tab. This button uses the currently selected category in the Category dropdown to limit the randomly opened page to that category.
 
@@ -183,17 +183,20 @@ Muted shouts receives a blur filter of `3px` and a reduction of opacity to `0.3`
 
 *Note: If someone is saying the sort of things that would make you want to mute them, consider if they are breaking site rules. If they are, reporting them is the best cause of action. But I get it, some people just never get along and if you'd just rather not see what certain people say this is a good solution.*
 
-### Reply
+### Reply:
+
 This adds a button which, when clicked, adds the user's name to the shoutbox input area. The name is automatically styled with the user's class colors. If text is already in the input area, the name is appended. *Note: For classes that use background colors, no styling is applied.*
 
-### Reply With Quote
+### Reply With Quote:
+
 This adds a button which, when clicked, adds the user's name (styled with their class color) and a short snippet of text to the shoutbox input area. It is in the following format:`"<Username>: <Text>…"`
 * The text is currently 65 characters long, to the nearest whole word.
 * If the text contains a link, it will be replaced with `[Link]`.
 * Smilies are not text and are therefore ignored. Don't quote people whose messages are 100% smiley.
 * Should work even if quoting a message that was generated with `/me`.
 
-### Gift Button
+### Gift Button:
+
 This adds a button to the message's dot menu which, when clicked, sends the user points and includes the message that the gift originated on. A text input area is added beside the button which defaults to the value set in the [Default Gift](#default-gift) setting, but the value can be temporarily changed before sending the gift. Upon successfully/unsuccessfully sending the points, a message is generated in chat notifying you of how many points were actually sent.
 
 ## Vault Features
