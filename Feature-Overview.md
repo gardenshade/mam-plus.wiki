@@ -7,6 +7,7 @@
 1. [Shoutbox Features](#shoutbox-features)
 1. [Vault Features](#vault-features)
 1. [User Features](#user-features)
+1. [Forum Features](#forum-features)
 1. [Other Features](#other-features)
 
 ---
@@ -193,7 +194,7 @@ This adds a button which, when clicked, adds the user's name (styled with their 
 * Should work even if quoting a message that was generated with `/me`.
 
 ### Gift Button
-This adds a button to the message's dot menu which, when clicked, sends the user points. A text input area is added beside the button which defaults to the value set in the [Default Gift](#default-gift) setting, but the value can be temporarily changed before sending the gift. Upon successfully/unsuccessfully sending the points, a message is generated in chat notifying you of how many points were actually sent.
+This adds a button to the message's dot menu which, when clicked, sends the user points and includes the message that the gift originated on. A text input area is added beside the button which defaults to the value set in the [Default Gift](#default-gift) setting, but the value can be temporarily changed before sending the gift. Upon successfully/unsuccessfully sending the points, a message is generated in chat notifying you of how many points were actually sent.
 
 ## Vault Features
 
@@ -206,6 +207,18 @@ Remove all images and text from the vault page except for the Donate prompt and 
 ### Default gift:
 
 Similarly to the Default Thank You Gift, if you have an amount you often prefer to give, autofill the Gift box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `1000`), the maximum will be used instead.
+
+### Gift history:
+
+This displays both a summary and a log of the gifting history between you and the user whose page you are currently on. Due to API limitations, your gift history will only show the most recent 50 gift exchanges.
+
+The summary indicates how many points you've received & sent and how many wedges you've received & sent. The gift log is a timestamped list of gift exchanges showing the date, inflow/outflow, and amount. In order to save space, the box becomes scrollable if more than a few gifts have been exchanged.
+
+## Forum Features
+
+### Thank button:
+
+This adds a button to each forum post which, when clicked, sends the user a FL wedge indicating which post it was sent from. You are only able to send one FL wedge per person per day. If the recipient has gifts disabled, sending the FL wedge will fail.
 
 ## Other Features
 
