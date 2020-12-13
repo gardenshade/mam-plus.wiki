@@ -155,6 +155,10 @@ These three options allow you to override the default ratio warning levels to se
 2. Ratio Warn L2 defaults to `0.666...`
 3. Ratio Warn L3 defaults to `1`
 
+### Minimum Ratio:
+
+By specifying a number in this setting, the L3 warning will trigger if your ratio would drop below that number. If you wish to use the Minimum Ratio as an alternative to the L3 ratio change, simply set the L3 to a very high number.
+
 ## Shoutbox Features
 
 ### Emphasize users:
@@ -198,6 +202,19 @@ This adds a button which, when clicked, adds the user's name (styled with their 
 ### Gift Button:
 
 This adds a button to the message's dot menu which, when clicked, sends the user points and includes the message that the gift originated on. A text input area is added beside the button which defaults to the value set in the [Default Gift](#default-gift) setting, but the value can be temporarily changed before sending the gift. Upon successfully/unsuccessfully sending the points, a message is generated in chat notifying you of how many points were actually sent.
+
+### Quick Shout:
+
+Allows the storing and loading of pre-written shoutbox messages. This generates 4 buttons (1 hidden) and an editor textbox (hidden):
+- *QuickShout combobox*: This allows you to select which QuickShout you wish to load in, or to create a name for a new QuickShout. With the box selected you can either click it to load a dropdown list of all saved QuickShouts or start typing to narrow down the list / create a new name.
+- *Clear button*: Clear the currently selected QuickShout from the editor.
+- *Select button*: Copy the text from the editor to the shoutbox input area.
+- *Save button*: The save button will save the value of the editor using whatever name is currently entered in the QuickShout combobox. It has 3 color-indicated states:
+> 1) Green: The text is saved and matches the stored content.
+> 1) Yellow: The text in the editor does not match what is stored, and saving will update the stored text.
+> 1) Orange: There is no entry that matches the selected name, and saving will create a new QuickShout.
+- *Delete button*: If the selected QuickShout has been saved, a Delete button will appear which will remove the QuickShout when clicked.
+- *Editor textbox*: This is where your QuickShouts are displayed to edit. The editor is hidden until text is added in the QuickShout combobox.
 
 ## Vault Features
 
