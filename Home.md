@@ -3,4 +3,5 @@
 * [Feature Overview](Feature-Overview)
 
 # Contributing
+* [Getting Started](getting-started)
 * [How to add a feature](How-to-add-a-feature)
