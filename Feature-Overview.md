@@ -1,14 +1,50 @@
 # Table of Contents
-1. [Global Features](#global-features)
-1. [Home Features](#home-features)
-1. [Search Features](#search-features)
-1. [Request Features](#request-features)
-1. [Torrent Features](#torrent-features)
-1. [Shoutbox Features](#shoutbox-features)
-1. [Vault Features](#vault-features)
-1. [User Features](#user-features)
-1. [Forum Features](#forum-features)
-1. [Other Features](#other-features)
+- [Global Features](#global-features)
+  * [Remove the banner](#remove-the-banner)
+  * [Remove the Seedbox button](#remove-the-seedbox-button)
+  * [Blurred background](#blurred-background)
+  * [Bypass the vault info page](#bypass-the-vault-info-page)
+  * [Shorten the vault & ratio text](#shorten-the-vault--ratio-text)
+  * [Bonus point delta](#bonus-point-delta)
+- [Home Features](#home-features)
+  * [Tidy Homepage News](#tidy-homepage-news)
+  * [Gift/Open All Newest Members](#giftopen-all-newest-members)
+- [Search Features](#search-features)
+  * [Hide/show snatched](#hideshow-snatched)
+  * [Persist snatched toggle](#persist-snatched-toggle)
+  * [Plaintext search results](#plaintext-search-results)
+  * [Collapse the Search Box](#collapse-the-search-box)
+  * [Generate Clickable Tags](#generate-clickable-tags)
+  * [Random Book Button](#random-book-button)
+- [Request Features](#request-features)
+  * [MAM-to-Goodreads buttons](#mam-to-goodreads-buttons)
+  * [Hide Hidden Requesters](#hide-hidden-requesters)
+  * [Plaintext request results](#plaintext-request-results)
+- [Torrent Features](#torrent-features)
+  * [MAM-to-Goodreads buttons](#mam-to-goodreads-buttons-1)
+  * [Default thank you gift](#default-thank-you-gift)
+  * [Protect your ratio](#protect-your-ratio)
+  * [Ratio Warn Level 1, 2, & 3](#ratio-warn-level-1-2--3)
+  * [Minimum Ratio](#minimum-ratio)
+- [Shoutbox Features](#shoutbox-features)
+  * [Emphasize users](#emphasize-users)
+  * [Emphasis style](#emphasis-style)
+  * [Mute users](#mute-users)
+  * [Reply](#reply)
+  * [Reply With Quote](#reply-with-quote)
+  * [Gift Button](#gift-button)
+  * [Quick Shout](#quick-shout)
+- [Vault Features](#vault-features)
+  * [Simplify the vault](#simplify-the-vault)
+- [User Features](#user-features)
+  * [Default gift](#default-gift)
+  * [Gift history](#gift-history)
+- [Forum Features](#forum-features)
+  * [Thank button](#thank-button)
+- [Other Features](#other-features)
+  * [Enable MAM+ alerts](#enable-mam-alerts)
+  * [Error log](#error-log)
+- [Upload Features](#upload-features)
 
 ---
 
@@ -18,19 +54,27 @@
 
 These features will run on every page since most of them deal with the information displayed at the top of the website.
 
-### Remove the banner:
+### Remove the banner
 
 Remove either the Banner Image or the Home button, because both link to the home page.
 
 Hiding the banner image provides a significant increase in vertical space. If your userscript extension is not caching the script's stylesheet, you may experience a "flash" as the banner loads in and is immediately removed. This does not seem to be present in Chrome using Violentmonkey, but appears in Firefox using Tampermonkey.
 
-Hiding the Home button simply tidies up the navigation menu.
+Hiding the Home button simply tidies up the main menu.
 
-### Bypass the vault info page:
+### Remove the Seedbox button
+
+This removes the "Get A Seedbox" button from the main menu.
+
+### Blurred background
+
+Add a subtle blur behind the banner & menu area using colors from the current banner. This obviously does not work very well if you have chosen to hide the banner.
+
+### Bypass the vault info page
 
 After using the Vault once, you know how to use it. By bypassing the Vault Info page and going directly to the vault, you save yourself an unnecessary click and page load.
 
-### Shorten the vault & ratio text:
+### Shorten the vault & ratio text
 
 By default, the Vault and Ratio are displayed as very long and very accurate numbers because some people have complained about how the numbers "don't change". However, we all know this is because those numbers/ratios can be exponentially huge, so small changes wouldn't otherwise show up.
 
@@ -38,9 +82,13 @@ The Vault text is displayed as `X.XXX million`, which provides plenty of detail 
 
 The Ratio text is reduced from six decimal places to two (`X.XX`), which may be a helpful space-saving measure if you've added extra links to your header area.
 
+### Bonus point delta
+
+Add an indication beside the displayed bonus point amount that shows how many points have been gained/lost since the last page navigation/refresh. The amount of points gained from seeding are not updated frequently by the site so don't expect to see much positive change after just a minute or two. Point loss is updated instantly.
+
 ## Home Features
 
-### Tidy Homepage News:
+### Tidy Homepage News
 
 This feature does multiple things to clean up the look of the homepage.
 - The homepage clock is removed since a global clock already exists on all pages.
@@ -48,7 +96,7 @@ This feature does multiple things to clean up the look of the homepage.
 - An "❎" button is added to each news item which, when clicked, will dismiss that news item.
 - If there are no news items on the page, the "Recent News" text is removed
 
-### Gift/Open All Newest Members:
+### Gift/Open All Newest Members
 
 This adds two buttons to the Newest Members section of the homepage and provides visual indication of which users have been gifted. (_Note: The visual indicator ONLY shows who has been gifted using this feature_). 
 - **Gift All**: Sends the value of points in the adjacent textbox to all ungifted members in the Newest Members section.
@@ -56,17 +104,17 @@ This adds two buttons to the Newest Members section of the homepage and provides
 
 ## Search Features
 
-### Hide/show snatched:
+### Hide/show snatched
 
 Create a button on the Search page that allows any previously snatched torrent results to be hidden. This includes *any* result that is currently—or has ever been—downloaded by you. By default, the feature does not hide anything until the button is clicked. The button can be found immediately before the Clear New button.
 
-### Persist snatched toggle:
+### Persist snatched toggle
 
 Make the Toggle Snatch feature remember if snatches are being hidden/shown. If snatches are set to Hidden, loading a Search page will result in those results being automatically hidden (and vice versa).
 
 *Note: Pages like "My Uploads" also count as search pages but consist solely of results that count as snatched. Using this feature on those pages will hide everything. This may cause confusion if the toggle is actively and set to Hide Snatched.*
 
-### Plaintext search results:
+### Plaintext search results
 
 Retrieve all results from the current Search page and formats them into a simple plaintext list separated by a new line (`\n`). The titles and authors are not checked for errors, unlike in the MAM-to-Goodreads feature, they are provided as-is. Two buttons are inserted at the top of the search results.
 
@@ -80,11 +128,11 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 3. `BY Author AND Author`: The first author is always preceded by `BY`; any following authors are preceded by `AND`.
 4. `FT Narrator AND Narrator`: The first narrator is always preceded by `FT`; any following narrators are preceded by `AND`.
 
-### Collapse the Search Box:
+### Collapse the Search Box
 
 Shrink the Search box down to just the header bar and make it clickable. Clicking on the header bar will then toggle the search box between expanded and collapsed states. This feature also removes the helpful links that take up a significant portion of space above the search box.
 
-### Generate Clickable Tags:
+### Generate Clickable Tags
 
 Convert the tags for each book on the Search page from plaintext into a clickable link that searches for that tag. There is some minor logic determining what is a tag and what isn't.
 1. Anything contained in square brackets or parenthesis is assumed to be a tag
@@ -92,7 +140,7 @@ Convert the tags for each book on the Search page from plaintext into a clickabl
 3. If a string of text is longer than 30 characters after breaking at the above boundaries, it is assumed to *not* be a tag
 4. If there are no valid tags that can be generated from the tag field, the original text is not hidden
 
-### Random Book Button:
+### Random Book Button
 
 Add a button to the Search box that, when clicked, will open a random upload page in a new tab. This button uses the currently selected category in the Category dropdown to limit the randomly opened page to that category.
 
@@ -100,11 +148,14 @@ Add a button to the Search box that, when clicked, will open a random upload pag
 
 ## Request Features
 
-### Hide Hidden Requesters:
+### MAM-to-Goodreads buttons
+See [MAM-to-Goodreads](#mam-to-goodreads-buttons-1) in Torrent Features
+
+### Hide Hidden Requesters
 
 Visually removes any search results on the Request page that were made by users who have their username set to "Hidden". A button is inserted near the Search button that will allow you to temporarily toggle whether hidden requesters are being hidden.
 
-### Plaintext request results:
+### Plaintext request results
 
 Retrieve all results from the current Request page and formats them into a simple plaintext list separated by a new line (`\n`). The titles and authors are not checked for errors, unlike in the MAM-to-Goodreads feature, they are provided as-is. Additionally, the results ignore the MAM+ Hide Hidden Requester feature and do not distinguish between audiobooks & e-books; limit the scope of your search to filter the results. Two buttons are inserted at the top of the Request results.
 
@@ -120,7 +171,7 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 
 ## Torrent Features
 
-### MAM-to-Goodreads buttons:
+### MAM-to-Goodreads buttons
 
 This is the feature that started it all. Up to four extra buttons will be added to the Torrent details page, each one linking to a custom Goodreads search. The searches are not 100% accurate, as they depend on the information available on the page being both accurate and formatted correctly, but some amount of logic exists to fix common problems. Regardless, once a search has been generated, it's often easy to see why it's not returning results and simply fix it on Goodreads.
 
@@ -134,20 +185,20 @@ Authors with initials are changed from the site's format of `A B Name` to Goodre
 
 **Author**: Useful for exploring other works by the author(s). This button exists if the author was provided (if an author was not provided, you should probably Report that page). A Goodreads author search is submitted and should accurately find the author page.
 
-**Series**: Useful for exploring the series the book belongs to. This button only exists if a series was provided. If a book has more than one series, problems may occur. Goodreads does not have a series search, so a generic Goodreads search is submitted using the series name and including `,` to try to find books that are part of a series. The search results prioritize book names, but the series is often on the first page or results.
+**Series**: Useful for exploring the series the book belongs to. This button only exists if a series was provided. If a book has more than one series, a button is generated for each one. Goodreads does not have a series search, so a generic Goodreads search is submitted using the series name and including `,` to try to find books that are part of a series. The search results prioritize book names, but the series is often on the first page or results.
 
-### Default thank you gift:
+### Default thank you gift
 
 If you have an amount you often prefer to give, autofill the Thanks box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `5000`), the maximum will be used instead.
 
-### Protect your ratio:
+### Protect your ratio
 
 Add multiple levels of visual warning to the Download button in order to avert unintended ratio loss. The amount of ratio loss that a download would cause is shown above the download button. There are three warning levels.
 1. The Download button changes color slightly (green-blue).
 1. The Download button changes color noticeably (orange).
 1. The Download button changes color obviously (red) and the button text is changed to "FL Recommended".
 
-### Ratio Warn Level 1, 2, & 3:
+### Ratio Warn Level 1, 2, & 3
 
 These three options allow you to override the default ratio warning levels to set your own thresholds. If they are empty they will remain at the default values. They must be in order from smallest to largest, though some validation checking is enabled. If a lower value is higher than a higher value, they will both be set to the same value.
 
@@ -155,17 +206,17 @@ These three options allow you to override the default ratio warning levels to se
 2. Ratio Warn L2 defaults to `0.666...`
 3. Ratio Warn L3 defaults to `1`
 
-### Minimum Ratio:
+### Minimum Ratio
 
 By specifying a number in this setting, the L3 warning will trigger if your ratio would drop below that number. If you wish to use the Minimum Ratio as an alternative to the L3 ratio change, simply set the L3 to a very high number.
 
 ## Shoutbox Features
 
-### Emphasize users:
+### Emphasize users
 
 Emphasize shouts by specified users. You may use User IDs or Usernames; usernames are not case sensitive. Shouts by the relevant users will automatically use the Emphasis Style settings even if no Emphasis Style has been submitted.
 
-### Emphasis style:
+### Emphasis style
 
 Change the background color of shouts by people in the Emphasize Users list to make them stand out more. By default, this adds a transparent 50% grey which appears lighter when using the dark theme and darker when using the light theme. Default: `0, 0%, 50%, 0.3`.
 
@@ -179,7 +230,7 @@ The style takes 4 comma-separated values for Hue, Saturation, Lightness, and Alp
 
 **Alpha**: Any number from `0-1`. A value of `0` is transparent, `0.5` would be half-transparent, and `1` is fully opaque.
 
-### Mute users:
+### Mute users
 
 Similarly to the Emphasize Users features, any shout matching a provided User ID or Username will have a style applied to it. By muting a user, any shout they make will be automatically blurred and deemphasized, much like some "spoiler" tags. Hovering the mouse over a muted shout will reveal its text.
 
@@ -187,11 +238,11 @@ Muted shouts receives a blur filter of `3px` and a reduction of opacity to `0.3`
 
 *Note: If someone is saying the sort of things that would make you want to mute them, consider if they are breaking site rules. If they are, reporting them is the best cause of action. But I get it, some people just never get along and if you'd just rather not see what certain people say this is a good solution.*
 
-### Reply:
+### Reply
 
 This adds a button which, when clicked, adds the user's name to the shoutbox input area. The name is automatically styled with the user's class colors. If text is already in the input area, the name is appended. *Note: For classes that use background colors, no styling is applied.*
 
-### Reply With Quote:
+### Reply With Quote
 
 This adds a button which, when clicked, adds the user's name (styled with their class color) and a short snippet of text to the shoutbox input area. It is in the following format:`"<Username>: <Text>…"`
 * The text is currently 65 characters long, to the nearest whole word.
@@ -199,11 +250,11 @@ This adds a button which, when clicked, adds the user's name (styled with their 
 * Smilies are not text and are therefore ignored. Don't quote people whose messages are 100% smiley.
 * Should work even if quoting a message that was generated with `/me`.
 
-### Gift Button:
+### Gift Button
 
 This adds a button to the message's dot menu which, when clicked, sends the user points and includes the message that the gift originated on. A text input area is added beside the button which defaults to the value set in the [Default Gift](#default-gift) setting, but the value can be temporarily changed before sending the gift. Upon successfully/unsuccessfully sending the points, a message is generated in chat notifying you of how many points were actually sent.
 
-### Quick Shout:
+### Quick Shout
 
 Allows the storing and loading of pre-written shoutbox messages. This generates 4 buttons (1 hidden) and an editor textbox (hidden):
 - *QuickShout combobox*: This allows you to select which QuickShout you wish to load in, or to create a name for a new QuickShout. With the box selected you can either click it to load a dropdown list of all saved QuickShouts or start typing to narrow down the list / create a new name.
@@ -218,17 +269,17 @@ Allows the storing and loading of pre-written shoutbox messages. This generates 
 
 ## Vault Features
 
-### Simplify the vault:
+### Simplify the vault
 
 Remove all images and text from the vault page except for the Donate prompt and list of donations. Everything else is just clutter anyway. This also works on the Vault Info page if you've chosen not to skip over it for some reason.
 
 ## User Features
 
-### Default gift:
+### Default gift
 
 Similarly to the Default Thank You Gift, if you have an amount you often prefer to give, autofill the Gift box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `1000`), the maximum will be used instead.
 
-### Gift history:
+### Gift history
 
 This displays both a summary and a log of the gifting history between you and the user whose page you are currently on. Due to API limitations, your gift history will only show the most recent 50 gift exchanges.
 
@@ -236,13 +287,13 @@ The summary indicates how many points you've received & sent and how many wedges
 
 ## Forum Features
 
-### Thank button:
+### Thank button
 
 This adds a button to each forum post which, when clicked, sends the user a FL wedge indicating which post it was sent from. You are only able to send one FL wedge per person per day. If the recipient has gifts disabled, sending the FL wedge will fail.
 
 ## Other Features
 
-### Enable MAM+ alerts:
+### Enable MAM+ alerts
 
 MAM+ alerts are my way of letting you know about changes to the extension. A small banner will appear at the bottom of the screen with important or useful information. These banners only show up once and cannot be triggered again. Currently, there are two circumstances where a message will be generated.
 
@@ -250,6 +301,10 @@ MAM+ alerts are my way of letting you know about changes to the extension. A sma
 
 **Update message**: When a new version of the script is installed, the message will display a summary of changes and, if relevant, a list of known bugs that have been introduced.
 
-### Error log:
+### Error log
 
 **There is no need to enable this feature for general use** though enabling it will not have any consequences. When enabled, the script will provide more verbose log messages to the Browser console. This is useful only for debugging.
+
+## Upload Features
+
+_Coming soon_
