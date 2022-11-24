@@ -2,10 +2,12 @@
 - [Global Features](#global-features)
   * [Remove the banner](#remove-the-banner)
   * [Remove the Seedbox button](#remove-the-seedbox-button)
+  * [Remove the Donations menu item](#remove-the-donations-menu-item)
   * [Blurred background](#blurred-background)
   * [Bypass the vault info page](#bypass-the-vault-info-page)
   * [Shorten the vault & ratio text](#shorten-the-vault--ratio-text)
   * [Bonus point delta](#bonus-point-delta)
+  * [Force navigation to the top](#force-navigation-to-the-top)
 - [Home Features](#home-features)
   * [Tidy Homepage News](#tidy-homepage-news)
   * [Gift/Open All Newest Members](#giftopen-all-newest-members)
@@ -48,11 +50,19 @@
 
 ---
 
+Make sure to click the `Save M+ Settings??` button to save your changes.
+
+![image](https://user-images.githubusercontent.com/46079004/203874395-d5b47aab-7aa9-42fa-8b49-a6d210cf720a.png)
+
+---
+
 # Feature Overview
 
 ## Global Features
 
 These features will run on every page since most of them deal with the information displayed at the top of the website.
+
+![image](https://user-images.githubusercontent.com/46079004/203873964-d661e397-32b0-4404-a264-4675b3b80611.png)
 
 ### Remove the banner
 
@@ -65,6 +75,10 @@ Hiding the Home button simply tidies up the main menu.
 ### Remove the Seedbox button
 
 This removes the "Get A Seedbox" button from the main menu.
+
+### Remove the Donations menu item
+
+This removes the "Donations" button from the main menu.
 
 ### Blurred background
 
@@ -86,7 +100,13 @@ The Ratio text is reduced from six decimal places to two (`X.XX`), which may be 
 
 Add an indication beside the displayed bonus point amount that shows how many points have been gained/lost since the last page navigation/refresh. The amount of points gained from seeding are not updated frequently by the site so don't expect to see much positive change after just a minute or two. Point loss is updated instantly.
 
+### Force navigation to the top
+
+This forces the navigation menu to remain at the top of the page even when scrolling down.
+
 ## Home Features
+
+![image](https://user-images.githubusercontent.com/46079004/203874019-d8dc06f1-9711-4ea5-ae22-3fb0a53152ef.png)
 
 ### Tidy Homepage News
 
@@ -103,6 +123,8 @@ This adds two buttons to the Newest Members section of the homepage and provides
 - **Open All Ungifted**: Opens the user pages of ungifted members in the Newest Members section.
 
 ## Search Features
+
+![image](https://user-images.githubusercontent.com/46079004/203874046-c9f6d45b-e03d-4124-b5f8-001d72f6d418.png)
 
 ### Hide/show snatched
 
@@ -148,6 +170,8 @@ Add a button to the Search box that, when clicked, will open a random upload pag
 
 ## Request Features
 
+![image](https://user-images.githubusercontent.com/46079004/203874085-867e8ddc-8dd2-4ad3-bbb7-19868d239163.png)
+
 ### MAM-to-Goodreads buttons
 See [MAM-to-Goodreads](#mam-to-goodreads-buttons-1) in Torrent Features
 
@@ -170,6 +194,8 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 4. `FT Narrator AND Narrator`: The first narrator is always preceded by `FT`; any following narrators are preceded by `AND`.
 
 ## Torrent Features
+
+![image](https://user-images.githubusercontent.com/46079004/203874116-98a47294-e9f9-4ce5-8f99-52c0ec08ddd9.png)
 
 ### MAM-to-Goodreads buttons
 
@@ -211,6 +237,8 @@ These three options allow you to override the default ratio warning levels to se
 By specifying a number in this setting, the L3 warning will trigger if your ratio would drop below that number. If you wish to use the Minimum Ratio as an alternative to the L3 ratio change, simply set the L3 to a very high number.
 
 ## Shoutbox Features
+
+![image](https://user-images.githubusercontent.com/46079004/203874191-dc327b51-f8f7-4b4e-a3dc-cb444c8cb4af.png)
 
 ### Emphasize users
 
@@ -269,11 +297,15 @@ Allows the storing and loading of pre-written shoutbox messages. This generates 
 
 ## Vault Features
 
+![image](https://user-images.githubusercontent.com/46079004/203874258-a1a523af-b4df-4702-8252-78ad07ac8923.png)
+
 ### Simplify the vault
 
 Remove all images and text from the vault page except for the Donate prompt and list of donations. Everything else is just clutter anyway. This also works on the Vault Info page if you've chosen not to skip over it for some reason.
 
 ## User Features
+
+![image](https://user-images.githubusercontent.com/46079004/203874284-706086b8-b686-45ea-9b92-85c117999599.png)
 
 ### Default gift
 
@@ -287,11 +319,15 @@ The summary indicates how many points you've received & sent and how many wedges
 
 ## Forum Features
 
+![image](https://user-images.githubusercontent.com/46079004/203874307-99feb492-b4b3-467c-adfe-e9eedad4a301.png)
+
 ### Thank button
 
 This adds a button to each forum post which, when clicked, sends the user a FL wedge indicating which post it was sent from. You are only able to send one FL wedge per person per day. If the recipient has gifts disabled, sending the FL wedge will fail.
 
 ## Other Features
+
+![image](https://user-images.githubusercontent.com/46079004/203874320-d953ad58-ff78-4359-a6e8-86af4664b77d.png)
 
 ### Enable MAM+ alerts
 
