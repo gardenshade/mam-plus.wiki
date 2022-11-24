@@ -74,9 +74,13 @@ Hiding the Home button simply tidies up the main menu.
 
 ### Remove the Seedbox button
 
+![image](https://user-images.githubusercontent.com/46079004/203875496-451e3733-938b-4a27-9cd7-c642af390e32.png)
+
 This removes the "Get A Seedbox" button from the main menu.
 
 ### Remove the Donations menu item
+
+![image](https://user-images.githubusercontent.com/46079004/203875531-06912045-e055-4610-b08a-04946eff190e.png)
 
 This removes the "Donations" button from the main menu.
 
@@ -90,6 +94,8 @@ After using the Vault once, you know how to use it. By bypassing the Vault Info 
 
 ### Shorten the vault & ratio text
 
+![image](https://user-images.githubusercontent.com/46079004/203875934-1e6a2ddd-6445-42f2-b531-23906ef33387.png)
+
 By default, the Vault and Ratio are displayed as very long and very accurate numbers because some people have complained about how the numbers "don't change". However, we all know this is because those numbers/ratios can be exponentially huge, so small changes wouldn't otherwise show up.
 
 The Vault text is displayed as `X.XXX million`, which provides plenty of detail to let you know the progress of the Vault.
@@ -97,6 +103,8 @@ The Vault text is displayed as `X.XXX million`, which provides plenty of detail 
 The Ratio text is reduced from six decimal places to two (`X.XX`), which may be a helpful space-saving measure if you've added extra links to your header area.
 
 ### Bonus point delta
+
+![image](https://user-images.githubusercontent.com/46079004/203875986-4f635269-e1e6-43c1-a9d3-b7328a76c56e.png)
 
 Add an indication beside the displayed bonus point amount that shows how many points have been gained/lost since the last page navigation/refresh. The amount of points gained from seeding are not updated frequently by the site so don't expect to see much positive change after just a minute or two. Point loss is updated instantly.
 
@@ -117,6 +125,8 @@ This feature does multiple things to clean up the look of the homepage.
 - If there are no news items on the page, the "Recent News" text is removed
 
 ### Gift/Open All Newest Members
+
+![image](https://user-images.githubusercontent.com/46079004/203876047-2504cd1f-5d1c-4da5-b03d-941396450236.png)
 
 This adds two buttons to the Newest Members section of the homepage and provides visual indication of which users have been gifted. (_Note: The visual indicator ONLY shows who has been gifted using this feature_). 
 - **Gift All**: Sends the value of points in the adjacent textbox to all ungifted members in the Newest Members section.
