@@ -52,7 +52,7 @@
 
 Make sure to click the `Save M+ Settings??` button to save your changes.
 
-![image](https://user-images.githubusercontent.com/46079004/203874395-d5b47aab-7aa9-42fa-8b49-a6d210cf720a.png)
+![image](https://user-images.githubusercontent.com/46079004/203874755-aa384652-f471-48f7-bc39-702572683284.png)
 
 ---
 
@@ -62,7 +62,7 @@ Make sure to click the `Save M+ Settings??` button to save your changes.
 
 These features will run on every page since most of them deal with the information displayed at the top of the website.
 
-![image](https://user-images.githubusercontent.com/46079004/203873964-d661e397-32b0-4404-a264-4675b3b80611.png)
+![image](https://user-images.githubusercontent.com/46079004/203874777-239e2b67-8e42-4920-8a2c-82d09ecd8bca.png)
 
 ### Remove the banner
 
@@ -106,7 +106,7 @@ This forces the navigation menu to remain at the top of the page even when scrol
 
 ## Home Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874019-d8dc06f1-9711-4ea5-ae22-3fb0a53152ef.png)
+![image](https://user-images.githubusercontent.com/46079004/203874794-8f179aa0-b462-4c58-98b9-d108bf0b24b1.png)
 
 ### Tidy Homepage News
 
@@ -124,7 +124,7 @@ This adds two buttons to the Newest Members section of the homepage and provides
 
 ## Search Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874046-c9f6d45b-e03d-4124-b5f8-001d72f6d418.png)
+![image](https://user-images.githubusercontent.com/46079004/203874807-004bbb33-70f4-40ee-b0ca-e2f3ae4a3495.png)
 
 ### Hide/show snatched
 
@@ -170,7 +170,7 @@ Add a button to the Search box that, when clicked, will open a random upload pag
 
 ## Request Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874085-867e8ddc-8dd2-4ad3-bbb7-19868d239163.png)
+![image](https://user-images.githubusercontent.com/46079004/203874880-220f70ae-0f25-4efa-9b5d-a7a1dd02bd4d.png)
 
 ### MAM-to-Goodreads buttons
 See [MAM-to-Goodreads](#mam-to-goodreads-buttons-1) in Torrent Features
@@ -195,7 +195,7 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 
 ## Torrent Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874116-98a47294-e9f9-4ce5-8f99-52c0ec08ddd9.png)
+![image](https://user-images.githubusercontent.com/46079004/203874894-7202ffcd-37aa-4eef-a20b-516eb71f8dc4.png)
 
 ### MAM-to-Goodreads buttons
 
@@ -238,7 +238,7 @@ By specifying a number in this setting, the L3 warning will trigger if your rati
 
 ## Shoutbox Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874191-dc327b51-f8f7-4b4e-a3dc-cb444c8cb4af.png)
+![image](https://user-images.githubusercontent.com/46079004/203874913-b245456f-4699-4442-9f86-545c026d5ef8.png)
 
 ### Emphasize users
 
@@ -297,7 +297,7 @@ Allows the storing and loading of pre-written shoutbox messages. This generates 
 
 ## Vault Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874258-a1a523af-b4df-4702-8252-78ad07ac8923.png)
+![image](https://user-images.githubusercontent.com/46079004/203874930-0f628610-10b6-4c6c-ba4d-378f035774ad.png)
 
 ### Simplify the vault
 
@@ -305,7 +305,7 @@ Remove all images and text from the vault page except for the Donate prompt and 
 
 ## User Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874284-706086b8-b686-45ea-9b92-85c117999599.png)
+![image](https://user-images.githubusercontent.com/46079004/203874939-51e4fc2e-c100-4a23-ad51-572612ec86ae.png)
 
 ### Default gift
 
@@ -319,7 +319,7 @@ The summary indicates how many points you've received & sent and how many wedges
 
 ## Forum Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874307-99feb492-b4b3-467c-adfe-e9eedad4a301.png)
+![image](https://user-images.githubusercontent.com/46079004/203874964-0baddfb8-0ec2-4f4f-be74-d96c8d304f23.png)
 
 ### Thank button
 
@@ -327,7 +327,7 @@ This adds a button to each forum post which, when clicked, sends the user a FL w
 
 ## Other Features
 
-![image](https://user-images.githubusercontent.com/46079004/203874320-d953ad58-ff78-4359-a6e8-86af4664b77d.png)
+![image](https://user-images.githubusercontent.com/46079004/203874974-d8dfff47-6b2e-4845-85db-67b4ecbe7e50.png)
 
 ### Enable MAM+ alerts
 
