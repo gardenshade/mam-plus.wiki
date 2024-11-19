@@ -132,6 +132,15 @@ This adds two buttons to the Newest Members section of the homepage and provides
 - **Gift All**: Sends the value of points in the adjacent textbox to all ungifted members in the Newest Members section.
 - **Open All Ungifted**: Opens the user pages of ungifted members in the Newest Members section.
 
+![New User Gift page features](https://github.com/user-attachments/assets/ca99933a-d09f-493d-a5a0-c42b5ecf7096)
+
+This feature also adds additional buttons to the New Users page:
+- **Select 100 Ungifted**: Selects the top 100 (oldest) ungifted members.
+- **Unselect All**: Deselects all checkboxes.
+- **Gift Amount Textbox**: A textbox which takes a value between 5–100 (default 100).
+- **Gift All Selected**: Takes the value from the Gift Amount and sends a gift to each selected member. This button takes a long time to run as it's throttled to only send 1 gift every 3 seconds, so the page should be left open until it completes. A checkmark is placed beside each member who is gifted this way. Each batch of 100 takes 300 seconds and (as of 2024) there are 500 members displayed on the New User page.
+- **Open Ungifted in Tabs**: Opens the user pages of ungifted members. This may open a LOT of tabs.
+
 ## Search Features
 
 ![image](https://user-images.githubusercontent.com/46079004/203874807-004bbb33-70f4-40ee-b0ca-e2f3ae4a3495.png)
@@ -326,6 +335,12 @@ Similarly to the Default Thank You Gift, if you have an amount you often prefer 
 This displays both a summary and a log of the gifting history between you and the user whose page you are currently on. Due to API limitations, your gift history will only show the most recent 50 gift exchanges.
 
 The summary indicates how many points you've received & sent and how many wedges you've received & sent. The gift log is a timestamped list of gift exchanges showing the date, inflow/outflow, and amount. In order to save space, the box becomes scrollable if more than a few gifts have been exchanged.
+
+### User Notes
+
+This generates a textbox where you can store text on a user's page. Useful for keeping track of what books they've recommended to you, or anything else you can imagine. Don't use it to be a weird stalker. The text is stored in the usescript.
+![User Notes screenshot](https://github.com/user-attachments/assets/b9efcc83-e0c7-40be-8806-4aefe1926ddb)
+
 
 ## Forum Features
 
