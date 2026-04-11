@@ -6,7 +6,7 @@
   * [Blurred background](#blurred-background)
   * [Bypass the vault info page](#bypass-the-vault-info-page)
   * [Shorten the vault & ratio text](#shorten-the-vault--ratio-text)
-  * [Bonus point delta](#bonus-point-delta)
+  * [Bonus point change](#bonus-point-delta)
   * [Force navigation to the top](#force-navigation-to-the-top)
 - [Home Features](#home-features)
   * [Tidy Homepage News](#tidy-homepage-news)
@@ -24,6 +24,7 @@
   * [Plaintext request results](#plaintext-request-results)
 - [Torrent Features](#torrent-features)
   * [MAM-to-Goodreads buttons](#mam-to-goodreads-buttons-1)
+  * [Currently Reading](#currently-reading)
   * [Default thank you gift](#default-thank-you-gift)
   * [Protect your ratio](#protect-your-ratio)
   * [Ratio Warn Level 1, 2, & 3](#ratio-warn-level-1-2--3)
@@ -31,9 +32,8 @@
 - [Shoutbox Features](#shoutbox-features)
   * [Emphasize users](#emphasize-users)
   * [Emphasis style](#emphasis-style)
+  * [Emphasize self](#emphasize-self)
   * [Mute users](#mute-users)
-  * [Reply](#reply)
-  * [Reply With Quote](#reply-with-quote)
   * [Gift Button](#gift-button)
   * [Quick Shout](#quick-shout)
 - [Vault Features](#vault-features)
@@ -218,6 +218,8 @@ The Plaintext results are primarily useful for automation, so they follow a spec
 
 ### MAM-to-Goodreads buttons
 
+There are now buttons for MAM-to-Goodreads, MAM-to-StoryGraph, and MAM-to-Audible, all with similar usage.
+
 This is the feature that started it all. Up to four extra buttons will be added to the Torrent details page, each one linking to a custom Goodreads search. The searches are not 100% accurate, as they depend on the information available on the page being both accurate and formatted correctly, but some amount of logic exists to fix common problems. Regardless, once a search has been generated, it's often easy to see why it's not returning results and simply fix it on Goodreads.
 
 Titles are processed to remove any text in brackets, are checked to see if they are split with a dash, removing the second half (unless the first half is the author name), and are shortened enough (if needed) that they should still be specific but not *overly* specific.
@@ -235,6 +237,10 @@ Authors with initials are changed from the site's format of `A B Name` to Goodre
 ### Default thank you gift
 
 If you have an amount you often prefer to give, autofill the Thanks box with a specified amount. This feature takes any alphanumeric value, though any non-numeric value is considered to be `max`. If the numeric value is higher than your maximum allowable amount (default: `5000`), the maximum will be used instead.
+
+### Currently reading
+
+Adds a textbox which generates a BBCode text snippet suitable for pasting into your forum signature, using data from the current book description.
 
 ### Protect your ratio
 
@@ -277,6 +283,20 @@ The style takes 4 comma-separated values for Hue, Saturation, Lightness, and Alp
 
 **Alpha**: Any number from `0-1`. A value of `0` is transparent, `0.5` would be half-transparent, and `1` is fully opaque.
 
+### Emphasize Self
+
+Change the background color of shouts by other people who mention your username. By default, this adds a transparent 25% purple. Default: `266, 75%, 63%, 0.25`.
+
+The style takes 4 comma-separated values for Hue, Saturation, Lightness, and Alpha (Opacity).
+
+**Hue**: Any number from `0-360` corresponding to the color wheel. The start and end values are both pure `red`.
+
+**Saturation**: Any percent from `0-100%`. A value of `0%` is completely desaturated (grey) and a value of `100%` is fully saturated.
+
+**Lightness**: Any percent from `0-100%`. Values below `50%` are shades of the hue, with `0%` being `black`; values above `50%` are tints of the hue, with `100%` being `white`.
+
+**Alpha**: Any number from `0-1`. A value of `0` is transparent, `0.5` would be half-transparent, and `1` is fully opaque.
+
 ### Mute users
 
 Similarly to the Emphasize Users features, any shout matching a provided User ID or Username will have a style applied to it. By muting a user, any shout they make will be automatically blurred and deemphasized, much like some "spoiler" tags. Hovering the mouse over a muted shout will reveal its text.
@@ -284,18 +304,6 @@ Similarly to the Emphasize Users features, any shout matching a provided User ID
 Muted shouts receives a blur filter of `3px` and a reduction of opacity to `0.3`. Temporarily unmuted shouts remove the blur but only receive a slight increase in opacity to `0.7`.
 
 *Note: If someone is saying the sort of things that would make you want to mute them, consider if they are breaking site rules. If they are, reporting them is the best cause of action. But I get it, some people just never get along and if you'd just rather not see what certain people say this is a good solution.*
-
-### Reply
-
-This adds a button which, when clicked, adds the user's name to the shoutbox input area. The name is automatically styled with the user's class colors. If text is already in the input area, the name is appended. *Note: For classes that use background colors, no styling is applied.*
-
-### Reply With Quote
-
-This adds a button which, when clicked, adds the user's name (styled with their class color) and a short snippet of text to the shoutbox input area. It is in the following format:`"<Username>: <Text>…"`
-* The text is currently 65 characters long, to the nearest whole word.
-* If the text contains a link, it will be replaced with `[Link]`.
-* Smilies are not text and are therefore ignored. Don't quote people whose messages are 100% smiley.
-* Should work even if quoting a message that was generated with `/me`.
 
 ### Gift Button
 
